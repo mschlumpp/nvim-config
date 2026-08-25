@@ -544,6 +544,7 @@ return {
                     vim.print = _G.dd
 
                     -- Toggle bindings
+                    Snacks.toggle.option('list', { name = 'list' }):map('<leader>tl')
                     Snacks.toggle.option('spell', { name = 'spelling' }):map('<leader>ts')
                     Snacks.toggle.option('wrap', { name = 'wrapping' }):map('<leader>tw')
                     Snacks.toggle.diagnostics({ name = 'diagnostics' }):map('<leader>td')
