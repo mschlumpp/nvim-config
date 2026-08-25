@@ -400,7 +400,6 @@ return {
         'folke/snacks.nvim',
         keys = {
             { "<leader>bk",      function() Snacks.bufdelete() end,                         desc = "kill-buffer" },
-            { "<leader>gg",      function() Snacks.lazygit() end,                           desc = "lazygit" },
             { "<leader>;",       function() Snacks.scratch() end,                           desc = "toggle-scratch" },
             { "<leader>:",       function() Snacks.scratch.select() end,                    desc = "select-scratch" },
             { "<leader>fp",      function() Snacks.picker.projects() end,                   desc = "projects" },
@@ -463,9 +462,6 @@ return {
             explorer = {
                 enabled = true,
                 replace_netrw = false,
-            },
-            lazygit = {
-                enabled = true,
             },
             toggle = {
                 color = {
