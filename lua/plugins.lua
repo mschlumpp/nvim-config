@@ -224,6 +224,10 @@ return {
         },
     },
     {
+        'tpope/vim-abolish',
+        event = 'VeryLazy',
+    },
+    {
         'lewis6991/gitsigns.nvim',
         event = 'BufReadPre',
         opts = {
