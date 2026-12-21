@@ -45,6 +45,7 @@
   "nvim-web-devicons": { "branch": "master", "commit": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b" },
   "oil.nvim": { "branch": "master", "commit": "4111fbea7a68b1f64527f3e531f78be895b286ee" },
   "onedarkpro.nvim": { "branch": "main", "commit": "24c806cb85c1f84d9faaff457cf7aa87c685a070" },
+  "org.nvim": { "branch": "main", "commit": "6cd80221ec6487dc3656a939ed89abb5e2fe34d0" },
   "orgmode": { "branch": "master", "commit": "65eed3046dd599f20392bc8b1ec87e98f2eb492c" },
   "perfanno.nvim": { "branch": "master", "commit": "7b4b876374607b139a029563ad0a27065edcaf7b" },
   "persisted.nvim": { "branch": "main", "commit": "b865adb40cf43ace229f09cd4051d8d03b3f6fa8" },

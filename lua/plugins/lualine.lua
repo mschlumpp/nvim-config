@@ -19,9 +19,6 @@ return {
                 lualine_b = {
                     'branch',
                     'diff',
-                    function ()
-                        return (orgmode and orgmode.statusline())
-                    end
                 },
                 lualine_c = {
                     'filename',
@@ -31,6 +28,9 @@ return {
                     },
                 },
                 lualine_x = {
+                    function()
+                        return require'org'.statusline()
+                    end,
                     'encoding',
                     'fileformat',
                     function()
